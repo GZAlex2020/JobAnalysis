@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "engine-config.schema.json",
+  "title": "EngineConfig",
+  "type": "object",
+  "required": ["engineVersion","scoreWeights","maxMatches","maxGapSkills","gapThreshold","seniorityYears","matchScoreCap","strengthParams","categoryLearningCost","seniorityBoostTitles","defaultRoleTypicalYears"],
+  "properties": {
+    "engineVersion": { "const": "1.0.0" },
+    "scoreWeights": {
+      "type": "object",
+      "required": ["core","bonus","experience","education","intent"],
+      "properties": {
+        "core": { "const": 0.50 }, "bonus": { "const": 0.15 },
+        "experience": { "const": 0.15 }, "education": { "const": 0.10 }, "intent": { "const": 0.10 }
+      },
+      "additionalProperties": false
+    },
+    "maxMatches": { "const": 6 },
+    "maxGapSkills": { "type": "integer", "minimum": 1 },
+    "gapThreshold": { "type": "number", "minimum": 0, "maximum": 1 },
+    "seniorityYears": { "type": "object" },
+    "matchScoreCap": { "type": "integer", "minimum": 1 },
+    "strengthParams": {
+      "type": "object",
+      "required": ["manualBase","manualProficiencyFactor","manualYearsFactor","manualYearsCap","extractedBase","extractedFrequencyFactor","extractedTitleBonus"],
+      "properties": {
+        "manualBase": { "type": "number" }, "manualProficiencyFactor": { "type": "number" },
+        "manualYearsFactor": { "type": "number" }, "manualYearsCap": { "type": "number" },
+        "extractedBase": { "type": "number" }, "extractedFrequencyFactor": { "type": "number" },
+        "extractedTitleBonus": { "type": "number" }
+      }
+    },
+    "categoryLearningCost": {
+      "type": "object",
+      "required": ["language","frontend","backend","mobile","data","ai","devops","database","cloud","testing","product","design","soft"],
+      "properties": {
+        "language": {"type":"integer","minimum":1,"maximum":5}, "frontend": {"type":"integer","minimum":1,"maximum":5},
+        "backend": {"type":"integer","minimum":1,"maximum":5}, "mobile": {"type":"integer","minimum":1,"maximum":5},
+        "data": {"type":"integer","minimum":1,"maximum":5}, "ai": {"type":"integer","minimum":1,"maximum":5},
+        "devops": {"type":"integer","minimum":1,"maximum":5}, "database": {"type":"integer","minimum":1,"maximum":5},
+        "cloud": {"type":"integer","minimum":1,"maximum":5}, "testing": {"type":"integer","minimum":1,"maximum":5},
+        "product": {"type":"integer","minimum":1,"maximum":5}, "design": {"type":"integer","minimum":1,"maximum":5},
+        "soft": {"type":"integer","minimum":1,"maximum":5}
+      },
+      "additionalProperties": false
+    },
+    "seniorityBoostTitles": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "defaultRoleTypicalYears": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-27T06:39:34.546Z",
+  "files": {
+    "skill-dictionary.json": {
+      "version": "087a9105",
+      "bytes": 12868,
+      "sha256": "087a910517a8a631921dba22d6259451ef13e081be9182c38f39750d1c252a46"
+    },
+    "role-catalog.json": {
+      "version": "d9770f48",
+      "bytes": 17211,
+      "sha256": "d9770f4821639d3f6b315481dd4291eb8d9d0a6bfaadb8ab99f9739d8bc5b382"
+    },
+    "platform-config.json": {
+      "version": "6f6be73f",
+      "bytes": 4128,
+      "sha256": "6f6be73f4b023af3f1a1f776ce6e2421740b2e0a32b81d45cfd4ff1dba2b72f1"
+    },
+    "salary-city-factors.json": {
+      "version": "2970fc04",
+      "bytes": 249,
+      "sha256": "2970fc040257d93077b008efcd2e3b54ce98116e5b42b904710d8bb41352abe2"
+    },
+    "engine-config.json": {
+      "version": "1.0.0",
+      "bytes": 1127,
+      "sha256": "9f4b1d22387d9e7c874ea794ae242b2794c1654bc00da715fa19425d6309708b"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "showcase-1",
+    "title": ".NET 架构师",
+    "company": "深圳科脉",
+    "salary": "20-35K/月",
+    "location": "深圳南山",
+    "city": "深圳",
+    "requirements": "6年以上；Socket、ASP.NET MVC、WCF、Web API、Redis、RabbitMQ",
+    "keywords": ["ASP.NET", "WCF", "Redis", "RabbitMQ"],
+    "searchKeyword": ".NET架构师",
+    "source": "job1001",
+    "sourceUrl": "https://yjs.job1001.com/job_detail/52907495.html"
+  },
+  {
+    "id": "showcase-2",
+    "title": ".NET 系统架构师",
+    "company": "金千禧金融",
+    "salary": "18-25K/月",
+    "location": "深圳",
+    "city": "深圳",
+    "requirements": "8年以上，5年架构；微服务、分布式、消息队列",
+    "keywords": [".NET", "微服务", "分布式", "消息队列"],
+    "searchKeyword": ".NET系统架构师",
+    "source": "36hjob",
+    "sourceUrl": "https://bx.36hjob.com/job-qMwYO.html"
+  },
+  {
+    "id": "showcase-3",
+    "title": "系统架构师",
+    "company": "广东钱端",
+    "salary": "18-30K/月",
+    "location": "广州",
+    "city": "广州",
+    "requirements": "10年及以上；C/S、B/S、WinForms、WCF、集群部署",
+    "keywords": ["C/S", "B/S", "WinForms", "WCF"],
+    "searchKeyword": "系统架构师",
+    "source": "36hjob",
+    "sourceUrl": "https://www.36hjob.com/job-qjlDW.html"
+  },
+  {
+    "id": "showcase-4",
+    "title": "C# .NET 系统架构师",
+    "company": "云卓全景",
+    "salary": "面议",
+    "location": "广州天河，招4人",
+    "city": "广州",
+    "requirements": "5年以上 .NET + 3年架构；SOA/ESB、Redis/Nginx/SQL Server 集群",
+    "keywords": ["C#", ".NET", "Redis", "Nginx"],
+    "searchKeyword": "C# .NET架构师",
+    "source": "36hjob",
+    "sourceUrl": "https://ft.36hjob.com/job-XIdtp.html"
+  },
+  {
+    "id": "showcase-5",
+    "title": "系统架构师",
+    "company": "深圳水务科技",
+    "salary": "面议",
+    "location": "深圳福田",
+    "city": "深圳",
+    "requirements": "6年以上 .NET + 5年架构；WPF/MVVM、分布式、消息队列",
+    "keywords": [".NET", "WPF", "MVVM", "消息队列"],
+    "searchKeyword": ".NET系统架构师",
+    "source": "36hjob",
+    "sourceUrl": "https://wa.36hjob.com/job-rrgJh.html"
+  }
+]

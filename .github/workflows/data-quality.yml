@@ -1,0 +1,27 @@
+name: Data Quality
+
+on:
+  push:
+    paths:
+      - 'public/data/**'
+      - 'data/schemas/**'
+      - 'scripts/**'
+      - 'package.json'
+  pull_request:
+    paths:
+      - 'public/data/**'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: G1 数据 schema/语义/冻结断言
+        run: node scripts/validate-data.mjs
+      - name: G2 manifest 新鲜度（数据变更必须重生成 manifest）
+        run: |
+          node scripts/build-manifest.mjs
+          git diff --exit-code public/data/manifest.json || (echo "::error::manifest 过期，请运行 npm run data:manifest 后提交" && exit 1)
