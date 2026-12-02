@@ -5,17 +5,23 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# 发布 dist 到 gh-pages 分支：Pages 只需选择「从分支部署 → gh-pages / (root)」
-# 不依赖 configure-pages / deploy-pages，避免 Pages 源配置不一致导致白屏
+# 双轨发布，兼容两种 Pages 源设置：
+#   轨道 A：dist → gh-pages 分支（Source = Deploy from a branch 时生效）
+#   轨道 B：dist → GitHub Actions Pages 产物（Source = GitHub Actions 时生效）
+# 两条轨道互不阻断：即使其中一条因源配置不匹配失败，另一条仍会完成。
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
+    outputs:
+      actions_ready: ${{ steps.configure_pages.outcome }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -33,6 +39,8 @@ jobs:
         run: npm run build
       - name: G5 单测 (F1-F9)
         run: npm test
+
+      # 轨道 A：先发布到 gh-pages 分支，确保不受 Pages 源配置影响
       - name: 发布 dist 构建产物到 gh-pages 分支
         uses: peaceiris/actions-gh-pages@v4
         with:
@@ -41,3 +49,25 @@ jobs:
           publish_branch: gh-pages
           user_name: github-actions[bot]
           user_email: 41898282+github-actions[bot]@users.noreply.github.com
+
+      # 轨道 B：Actions Pages 产物，配置失败不阻断轨道 A
+      - name: 配置 Pages（仅 Actions 源需要）
+        id: configure_pages
+        continue-on-error: true
+        uses: actions/configure-pages@v5
+      - name: 上传 Pages 产物
+        if: steps.configure_pages.outcome == 'success'
+        uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.actions_ready == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
