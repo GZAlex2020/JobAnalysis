@@ -5,16 +5,16 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# 发布 dist 到 gh-pages 分支：Pages 只需选择「从分支部署 → gh-pages / (root)」
+# 不依赖 configure-pages / deploy-pages，避免 Pages 源配置不一致导致白屏
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  build:
+  build-and-deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,21 +23,21 @@ jobs:
       - run: npm ci
       - name: G1 数据校验
         run: npm run data:validate
+      - name: G2 manifest 新鲜度（数据变更必须重生成 manifest）
+        run: |
+          node scripts/build-manifest.mjs
+          git diff --exit-code public/data/manifest.json || (echo "::error::manifest 过期，请运行 npm run data:manifest 后提交" && exit 1)
       - name: G3 依赖合规
         run: npm run deps:check
       - name: G4+G6 类型检查与构建
         run: npm run build
       - name: G5 单测 (F1-F9)
         run: npm test
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: dist }
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - id: deploy
-        uses: actions/deploy-pages@v4
+      - name: 发布 dist 构建产物到 gh-pages 分支
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: gh-pages
+          user_name: github-actions[bot]
+          user_email: 41898282+github-actions[bot]@users.noreply.github.com

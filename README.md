@@ -47,9 +47,9 @@ npm run data:manifest # 数据变更后重生成 manifest.json
 技能词典（106 条）、岗位画像（14 个）、平台深链模板（5 家）、城市薪资系数均由公开 JD 人工归纳维护，**非爬虫抓取**。数据变更走 `scripts/gen-data.mjs` → `validate-data.mjs` → `build-manifest.mjs` 流程。
 
 ## 部署
-1. 推送到 GitHub 仓库，Settings → Pages → Source 选 GitHub Actions。
-2. `deploy.yml` 在 push 到 main 时自动构建、测试并发布（G1/G3/G4/G5 全通过才部署）。
-3. 首次需在 Pages 设置启用 GitHub Actions 部署。
+1. 推送到 `main` 分支后，`deploy.yml` 自动执行数据校验、manifest 新鲜度检查、依赖合规、类型检查、构建与单测；全部通过后将 `dist/` 构建产物发布到 `gh-pages` 分支。
+2. 在仓库 **Settings → Pages → Build and deployment → Source** 选择 **Deploy from a branch**，分支选 `gh-pages`，目录选 `/ (root)`，保存。
+3. 访问 `https://<用户名>.github.io/JobAnalysis/`。若此前误选 `main` 分支，Pages 会直接发布源码（`index.html` 仍引用 `/src/main.ts`）导致白屏，切到 `gh-pages` 后即恢复。
 
 ## 演进路线
 v1.1 深链方案 → v2.0 Serverless LLM 代理（文本抽取增强）→ v2.1 第三方聚合 API（需授权/付费）→ v3.0 合规自建岗位库。任一增强失败均回退 L0 深链主路线。

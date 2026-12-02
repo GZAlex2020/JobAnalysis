@@ -14,7 +14,12 @@ const FILES = [
   'skill-dictionary.json', 'role-catalog.json', 'platform-config.json',
   'salary-city-factors.json', 'engine-config.json',
 ];
+const MANIFEST_PATH = resolve(DATA, 'manifest.json');
+let previous = null;
+try { previous = JSON.parse(readFileSync(MANIFEST_PATH, 'utf8')); } catch { /* 首次生成 */ }
+
 const files = {};
+let dataChanged = false;
 for (const name of FILES) {
   const buf = readFileSync(resolve(DATA, name));
   const sha256 = createHash('sha256').update(buf).digest('hex');
@@ -23,7 +28,10 @@ for (const name of FILES) {
     version = JSON.parse(buf.toString('utf8')).engineVersion ?? version;
   }
   files[name] = { version, bytes: buf.length, sha256 };
+  if (previous?.files?.[name]?.sha256 !== sha256) dataChanged = true;
 }
-const manifest = { schemaVersion: 1, generatedAt: new Date().toISOString(), files };
-writeFileSync(resolve(DATA, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n', 'utf8');
-console.log('manifest written:', Object.keys(files).length, 'files');
+// 仅当数据文件真正变化时更新时间戳，保证 CI 的 git diff --exit-code 稳定通过
+const generatedAt = (!dataChanged && previous?.generatedAt) ? previous.generatedAt : new Date().toISOString();
+const manifest = { schemaVersion: 1, generatedAt, files };
+writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+console.log('manifest written:', Object.keys(files).length, 'files', dataChanged ? '(data changed)' : '(unchanged)');
