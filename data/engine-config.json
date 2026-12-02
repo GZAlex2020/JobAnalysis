@@ -1,0 +1,72 @@
+{
+  "engineVersion": "1.0.0",
+  "scoreWeights": {
+    "core": 0.5,
+    "bonus": 0.15,
+    "experience": 0.15,
+    "education": 0.1,
+    "intent": 0.1
+  },
+  "maxMatches": 6,
+  "maxGapSkills": 5,
+  "gapThreshold": 0.4,
+  "seniorityYears": {
+    "fresh": [
+      0,
+      1
+    ],
+    "junior": [
+      1,
+      3
+    ],
+    "mid": [
+      3,
+      5
+    ],
+    "senior": [
+      5,
+      10
+    ],
+    "expert": [
+      10,
+      50
+    ]
+  },
+  "matchScoreCap": 100,
+  "strengthParams": {
+    "manualBase": 0.5,
+    "manualProficiencyFactor": 0.1,
+    "manualYearsFactor": 0.05,
+    "manualYearsCap": 5,
+    "extractedBase": 0.3,
+    "extractedFrequencyFactor": 0.1,
+    "extractedTitleBonus": 0.2
+  },
+  "categoryLearningCost": {
+    "language": 2,
+    "frontend": 2,
+    "backend": 3,
+    "mobile": 3,
+    "data": 3,
+    "ai": 5,
+    "devops": 3,
+    "database": 2,
+    "cloud": 3,
+    "testing": 2,
+    "product": 2,
+    "design": 3,
+    "soft": 1
+  },
+  "seniorityBoostTitles": [
+    "架构师",
+    "资深",
+    "Staff",
+    "Principal",
+    "专家",
+    "高级"
+  ],
+  "defaultRoleTypicalYears": [
+    1,
+    5
+  ]
+}

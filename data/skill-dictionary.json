@@ -1,0 +1,805 @@
+[
+  {
+    "id": "javascript",
+    "canonical": "JavaScript",
+    "aliases": [
+      "js",
+      "ecmascript",
+      "es6"
+    ],
+    "category": "language"
+  },
+  {
+    "id": "typescript",
+    "canonical": "TypeScript",
+    "aliases": [
+      "ts"
+    ],
+    "category": "language"
+  },
+  {
+    "id": "java",
+    "canonical": "Java",
+    "aliases": [],
+    "category": "language"
+  },
+  {
+    "id": "python",
+    "canonical": "Python",
+    "aliases": [
+      "py"
+    ],
+    "category": "language"
+  },
+  {
+    "id": "go",
+    "canonical": "Go",
+    "aliases": [
+      "golang"
+    ],
+    "category": "language"
+  },
+  {
+    "id": "kotlin",
+    "canonical": "Kotlin",
+    "aliases": [],
+    "category": "language"
+  },
+  {
+    "id": "swift",
+    "canonical": "Swift",
+    "aliases": [],
+    "category": "language"
+  },
+  {
+    "id": "react",
+    "canonical": "React",
+    "aliases": [
+      "react.js",
+      "reactjs"
+    ],
+    "category": "frontend",
+    "tags": [
+      "ui",
+      "spa"
+    ]
+  },
+  {
+    "id": "vue",
+    "canonical": "Vue",
+    "aliases": [
+      "vue.js",
+      "vuejs"
+    ],
+    "category": "frontend",
+    "tags": [
+      "ui",
+      "spa"
+    ]
+  },
+  {
+    "id": "angular",
+    "canonical": "Angular",
+    "aliases": [
+      "angularjs"
+    ],
+    "category": "frontend"
+  },
+  {
+    "id": "html",
+    "canonical": "HTML",
+    "aliases": [
+      "html5"
+    ],
+    "category": "frontend"
+  },
+  {
+    "id": "css",
+    "canonical": "CSS",
+    "aliases": [
+      "css3"
+    ],
+    "category": "frontend"
+  },
+  {
+    "id": "sass",
+    "canonical": "Sass",
+    "aliases": [
+      "scss",
+      "less"
+    ],
+    "category": "frontend"
+  },
+  {
+    "id": "tailwind",
+    "canonical": "Tailwind CSS",
+    "aliases": [
+      "tailwind"
+    ],
+    "category": "frontend"
+  },
+  {
+    "id": "webpack",
+    "canonical": "Webpack",
+    "aliases": [],
+    "category": "frontend"
+  },
+  {
+    "id": "vite",
+    "canonical": "Vite",
+    "aliases": [],
+    "category": "frontend"
+  },
+  {
+    "id": "nextjs",
+    "canonical": "Next.js",
+    "aliases": [
+      "nextjs",
+      "next"
+    ],
+    "category": "frontend"
+  },
+  {
+    "id": "echarts",
+    "canonical": "ECharts",
+    "aliases": [
+      "echart"
+    ],
+    "category": "frontend"
+  },
+  {
+    "id": "spring",
+    "canonical": "Spring",
+    "aliases": [
+      "spring boot",
+      "springboot",
+      "springmvc"
+    ],
+    "category": "backend"
+  },
+  {
+    "id": "springcloud",
+    "canonical": "Spring Cloud",
+    "aliases": [
+      "spring cloud"
+    ],
+    "category": "backend"
+  },
+  {
+    "id": "django",
+    "canonical": "Django",
+    "aliases": [],
+    "category": "backend"
+  },
+  {
+    "id": "fastapi",
+    "canonical": "FastAPI",
+    "aliases": [
+      "fast api"
+    ],
+    "category": "backend"
+  },
+  {
+    "id": "express",
+    "canonical": "Express",
+    "aliases": [
+      "expressjs"
+    ],
+    "category": "backend"
+  },
+  {
+    "id": "nestjs",
+    "canonical": "NestJS",
+    "aliases": [
+      "nest"
+    ],
+    "category": "backend"
+  },
+  {
+    "id": "nodejs",
+    "canonical": "Node.js",
+    "aliases": [
+      "node",
+      "nodejs"
+    ],
+    "category": "backend"
+  },
+  {
+    "id": "mybatis",
+    "canonical": "MyBatis",
+    "aliases": [
+      "mybatisplus"
+    ],
+    "category": "backend"
+  },
+  {
+    "id": "hibernate",
+    "canonical": "Hibernate",
+    "aliases": [],
+    "category": "backend"
+  },
+  {
+    "id": "microservices",
+    "canonical": "微服务",
+    "aliases": [
+      "microservice",
+      "microservices"
+    ],
+    "category": "backend"
+  },
+  {
+    "id": "grpc",
+    "canonical": "gRPC",
+    "aliases": [],
+    "category": "backend"
+  },
+  {
+    "id": "kafka",
+    "canonical": "Kafka",
+    "aliases": [
+      "apache kafka"
+    ],
+    "category": "backend"
+  },
+  {
+    "id": "rabbitmq",
+    "canonical": "RabbitMQ",
+    "aliases": [],
+    "category": "backend"
+  },
+  {
+    "id": "android",
+    "canonical": "Android",
+    "aliases": [
+      "安卓"
+    ],
+    "category": "mobile"
+  },
+  {
+    "id": "ios",
+    "canonical": "iOS",
+    "aliases": [
+      "iphone"
+    ],
+    "category": "mobile"
+  },
+  {
+    "id": "jetpack",
+    "canonical": "Jetpack",
+    "aliases": [
+      "android jetpack"
+    ],
+    "category": "mobile"
+  },
+  {
+    "id": "compose",
+    "canonical": "Jetpack Compose",
+    "aliases": [
+      "compose"
+    ],
+    "category": "mobile"
+  },
+  {
+    "id": "flutter",
+    "canonical": "Flutter",
+    "aliases": [],
+    "category": "mobile"
+  },
+  {
+    "id": "reactnative",
+    "canonical": "React Native",
+    "aliases": [
+      "rn",
+      "react-native"
+    ],
+    "category": "mobile"
+  },
+  {
+    "id": "miniprogram",
+    "canonical": "微信小程序",
+    "aliases": [
+      "小程序",
+      "wechat mini program"
+    ],
+    "category": "mobile"
+  },
+  {
+    "id": "swiftui",
+    "canonical": "SwiftUI",
+    "aliases": [],
+    "category": "mobile"
+  },
+  {
+    "id": "objective-c",
+    "canonical": "Objective-C",
+    "aliases": [
+      "objc"
+    ],
+    "category": "mobile"
+  },
+  {
+    "id": "uniapp",
+    "canonical": "uni-app",
+    "aliases": [
+      "uniapp"
+    ],
+    "category": "mobile"
+  },
+  {
+    "id": "sql",
+    "canonical": "SQL",
+    "aliases": [],
+    "category": "data"
+  },
+  {
+    "id": "pandas",
+    "canonical": "Pandas",
+    "aliases": [],
+    "category": "data"
+  },
+  {
+    "id": "numpy",
+    "canonical": "NumPy",
+    "aliases": [],
+    "category": "data"
+  },
+  {
+    "id": "spark",
+    "canonical": "Spark",
+    "aliases": [
+      "apache spark",
+      "pyspark"
+    ],
+    "category": "data"
+  },
+  {
+    "id": "hadoop",
+    "canonical": "Hadoop",
+    "aliases": [],
+    "category": "data"
+  },
+  {
+    "id": "hive",
+    "canonical": "Hive",
+    "aliases": [],
+    "category": "data"
+  },
+  {
+    "id": "flink",
+    "canonical": "Flink",
+    "aliases": [
+      "apache flink"
+    ],
+    "category": "data"
+  },
+  {
+    "id": "etl",
+    "canonical": "ETL",
+    "aliases": [
+      "数据仓库"
+    ],
+    "category": "data"
+  },
+  {
+    "id": "tableau",
+    "canonical": "Tableau",
+    "aliases": [],
+    "category": "data"
+  },
+  {
+    "id": "powerbi",
+    "canonical": "Power BI",
+    "aliases": [
+      "powerbi"
+    ],
+    "category": "data"
+  },
+  {
+    "id": "sas",
+    "canonical": "SAS",
+    "aliases": [],
+    "category": "data"
+  },
+  {
+    "id": "machinelearning",
+    "canonical": "机器学习",
+    "aliases": [
+      "ml",
+      "machine learning"
+    ],
+    "category": "ai"
+  },
+  {
+    "id": "deeplearning",
+    "canonical": "深度学习",
+    "aliases": [
+      "dl",
+      "deep learning"
+    ],
+    "category": "ai"
+  },
+  {
+    "id": "pytorch",
+    "canonical": "PyTorch",
+    "aliases": [
+      "torch"
+    ],
+    "category": "ai"
+  },
+  {
+    "id": "tensorflow",
+    "canonical": "TensorFlow",
+    "aliases": [
+      "tf"
+    ],
+    "category": "ai"
+  },
+  {
+    "id": "nlp",
+    "canonical": "自然语言处理",
+    "aliases": [
+      "nlp"
+    ],
+    "category": "ai"
+  },
+  {
+    "id": "cv",
+    "canonical": "计算机视觉",
+    "aliases": [
+      "opencv",
+      "computer vision"
+    ],
+    "category": "ai"
+  },
+  {
+    "id": "llm",
+    "canonical": "大语言模型",
+    "aliases": [
+      "llm",
+      "大模型",
+      "gpt"
+    ],
+    "category": "ai"
+  },
+  {
+    "id": "rag",
+    "canonical": "RAG",
+    "aliases": [
+      "检索增强"
+    ],
+    "category": "ai"
+  },
+  {
+    "id": "prompt",
+    "canonical": "Prompt 工程",
+    "aliases": [
+      "prompt"
+    ],
+    "category": "ai"
+  },
+  {
+    "id": "langchain",
+    "canonical": "LangChain",
+    "aliases": [],
+    "category": "ai"
+  },
+  {
+    "id": "reinforcement",
+    "canonical": "强化学习",
+    "aliases": [
+      "rl"
+    ],
+    "category": "ai"
+  },
+  {
+    "id": "transformer",
+    "canonical": "Transformer",
+    "aliases": [],
+    "category": "ai"
+  },
+  {
+    "id": "docker",
+    "canonical": "Docker",
+    "aliases": [],
+    "category": "devops"
+  },
+  {
+    "id": "kubernetes",
+    "canonical": "Kubernetes",
+    "aliases": [
+      "k8s"
+    ],
+    "category": "devops"
+  },
+  {
+    "id": "jenkins",
+    "canonical": "Jenkins",
+    "aliases": [
+      "ci/cd"
+    ],
+    "category": "devops"
+  },
+  {
+    "id": "githubactions",
+    "canonical": "GitHub Actions",
+    "aliases": [
+      "github action"
+    ],
+    "category": "devops"
+  },
+  {
+    "id": "linux",
+    "canonical": "Linux",
+    "aliases": [
+      "unix"
+    ],
+    "category": "devops"
+  },
+  {
+    "id": "ansible",
+    "canonical": "Ansible",
+    "aliases": [],
+    "category": "devops"
+  },
+  {
+    "id": "terraform",
+    "canonical": "Terraform",
+    "aliases": [],
+    "category": "devops"
+  },
+  {
+    "id": "nginx",
+    "canonical": "Nginx",
+    "aliases": [],
+    "category": "devops"
+  },
+  {
+    "id": "git",
+    "canonical": "Git",
+    "aliases": [
+      "github",
+      "gitlab"
+    ],
+    "category": "devops"
+  },
+  {
+    "id": "prometheus",
+    "canonical": "Prometheus",
+    "aliases": [],
+    "category": "devops"
+  },
+  {
+    "id": "mysql",
+    "canonical": "MySQL",
+    "aliases": [],
+    "category": "database"
+  },
+  {
+    "id": "postgresql",
+    "canonical": "PostgreSQL",
+    "aliases": [
+      "postgres",
+      "pg"
+    ],
+    "category": "database"
+  },
+  {
+    "id": "redis",
+    "canonical": "Redis",
+    "aliases": [],
+    "category": "database"
+  },
+  {
+    "id": "oracle",
+    "canonical": "Oracle",
+    "aliases": [],
+    "category": "database"
+  },
+  {
+    "id": "sqlserver",
+    "canonical": "SQL Server",
+    "aliases": [
+      "mssql"
+    ],
+    "category": "database"
+  },
+  {
+    "id": "sqlite",
+    "canonical": "SQLite",
+    "aliases": [],
+    "category": "database"
+  },
+  {
+    "id": "elasticsearch",
+    "canonical": "Elasticsearch",
+    "aliases": [
+      "es"
+    ],
+    "category": "database"
+  },
+  {
+    "id": "aws",
+    "canonical": "AWS",
+    "aliases": [
+      "amazon web services"
+    ],
+    "category": "cloud"
+  },
+  {
+    "id": "azure",
+    "canonical": "Azure",
+    "aliases": [],
+    "category": "cloud"
+  },
+  {
+    "id": "aliyun",
+    "canonical": "阿里云",
+    "aliases": [
+      "阿里云oss"
+    ],
+    "category": "cloud"
+  },
+  {
+    "id": "tencentcloud",
+    "canonical": "腾讯云",
+    "aliases": [
+      "腾讯云cos"
+    ],
+    "category": "cloud"
+  },
+  {
+    "id": "junit",
+    "canonical": "JUnit",
+    "aliases": [],
+    "category": "testing"
+  },
+  {
+    "id": "pytest",
+    "canonical": "Pytest",
+    "aliases": [],
+    "category": "testing"
+  },
+  {
+    "id": "selenium",
+    "canonical": "Selenium",
+    "aliases": [],
+    "category": "testing"
+  },
+  {
+    "id": "playwright",
+    "canonical": "Playwright",
+    "aliases": [],
+    "category": "testing"
+  },
+  {
+    "id": "loadrunner",
+    "canonical": "LoadRunner",
+    "aliases": [],
+    "category": "testing"
+  },
+  {
+    "id": "jmeter",
+    "canonical": "JMeter",
+    "aliases": [],
+    "category": "testing"
+  },
+  {
+    "id": "productdesign",
+    "canonical": "产品设计",
+    "aliases": [
+      "产品规划"
+    ],
+    "category": "product"
+  },
+  {
+    "id": "requirement",
+    "canonical": "需求分析",
+    "aliases": [
+      "需求管理"
+    ],
+    "category": "product"
+  },
+  {
+    "id": "axure",
+    "canonical": "Axure",
+    "aliases": [],
+    "category": "product"
+  },
+  {
+    "id": "prototype",
+    "canonical": "原型设计",
+    "aliases": [
+      "墨刀",
+      "figma原型"
+    ],
+    "category": "product"
+  },
+  {
+    "id": "agile",
+    "canonical": "敏捷开发",
+    "aliases": [
+      "scrum",
+      "agile"
+    ],
+    "category": "product"
+  },
+  {
+    "id": "figma",
+    "canonical": "Figma",
+    "aliases": [],
+    "category": "design"
+  },
+  {
+    "id": "sketch",
+    "canonical": "Sketch",
+    "aliases": [],
+    "category": "design"
+  },
+  {
+    "id": "photoshop",
+    "canonical": "Photoshop",
+    "aliases": [
+      "ps"
+    ],
+    "category": "design"
+  },
+  {
+    "id": "ui",
+    "canonical": "UI设计",
+    "aliases": [
+      "ui设计",
+      "视觉设计"
+    ],
+    "category": "design"
+  },
+  {
+    "id": "communication",
+    "canonical": "沟通能力",
+    "aliases": [
+      "沟通"
+    ],
+    "category": "soft"
+  },
+  {
+    "id": "teamwork",
+    "canonical": "团队协作",
+    "aliases": [
+      "团队合作"
+    ],
+    "category": "soft"
+  },
+  {
+    "id": "leadership",
+    "canonical": "领导力",
+    "aliases": [
+      "团队管理"
+    ],
+    "category": "soft"
+  },
+  {
+    "id": "problemsolving",
+    "canonical": "问题解决",
+    "aliases": [
+      "问题分析"
+    ],
+    "category": "soft"
+  },
+  {
+    "id": "learning",
+    "canonical": "学习能力",
+    "aliases": [
+      "快速学习"
+    ],
+    "category": "soft"
+  },
+  {
+    "id": "english",
+    "canonical": "英语",
+    "aliases": [
+      "english",
+      "cet-6",
+      "cet6"
+    ],
+    "category": "soft"
+  }
+]

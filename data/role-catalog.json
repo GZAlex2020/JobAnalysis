@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "frontend",
+    "name": "前端开发工程师",
+    "aliases": [
+      "前端开发",
+      "前端工程师",
+      "Web前端"
+    ],
+    "category": "frontend",
+    "coreSkills": [
+      {
+        "skillId": "javascript",
+        "weight": 3
+      },
+      {
+        "skillId": "html",
+        "weight": 3
+      },
+      {
+        "skillId": "css",
+        "weight": 3
+      },
+      {
+        "skillId": "react",
+        "weight": 2
+      },
+      {
+        "skillId": "typescript",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "vue",
+        "weight": 2
+      },
+      {
+        "skillId": "nextjs",
+        "weight": 1
+      },
+      {
+        "skillId": "webpack",
+        "weight": 1
+      },
+      {
+        "skillId": "echarts",
+        "weight": 1
+      }
+    ],
+    "searchKeywords": [
+      "前端开发",
+      "前端工程师",
+      "Web前端"
+    ],
+    "salaryBand": {
+      "fresh": [
+        8,
+        13
+      ],
+      "junior": [
+        13,
+        20
+      ],
+      "mid": [
+        20,
+        30
+      ],
+      "senior": [
+        30,
+        45
+      ],
+      "expert": [
+        45,
+        70
+      ]
+    },
+    "typicalTitles": [
+      "前端工程师",
+      "前端开发工程师",
+      "Web前端"
+    ],
+    "typicalYears": [
+      1,
+      5
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "backend",
+    "name": "后端开发工程师",
+    "aliases": [
+      "后端开发",
+      "服务端开发",
+      "Java开发"
+    ],
+    "category": "backend",
+    "coreSkills": [
+      {
+        "skillId": "java",
+        "weight": 3
+      },
+      {
+        "skillId": "spring",
+        "weight": 3
+      },
+      {
+        "skillId": "mysql",
+        "weight": 2
+      },
+      {
+        "skillId": "sql",
+        "weight": 2
+      },
+      {
+        "skillId": "microservices",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "redis",
+        "weight": 2
+      },
+      {
+        "skillId": "kafka",
+        "weight": 1
+      },
+      {
+        "skillId": "docker",
+        "weight": 1
+      },
+      {
+        "skillId": "springcloud",
+        "weight": 2
+      }
+    ],
+    "searchKeywords": [
+      "后端开发",
+      "Java开发",
+      "服务端开发"
+    ],
+    "salaryBand": {
+      "fresh": [
+        9,
+        14
+      ],
+      "junior": [
+        14,
+        22
+      ],
+      "mid": [
+        22,
+        35
+      ],
+      "senior": [
+        35,
+        55
+      ],
+      "expert": [
+        55,
+        85
+      ]
+    },
+    "typicalTitles": [
+      "后端工程师",
+      "Java开发工程师",
+      "服务端工程师"
+    ],
+    "typicalYears": [
+      2,
+      6
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "fullstack",
+    "name": "全栈开发工程师",
+    "aliases": [
+      "全栈开发",
+      "全栈工程师"
+    ],
+    "category": "fullstack",
+    "coreSkills": [
+      {
+        "skillId": "javascript",
+        "weight": 3
+      },
+      {
+        "skillId": "nodejs",
+        "weight": 2
+      },
+      {
+        "skillId": "react",
+        "weight": 2
+      },
+      {
+        "skillId": "sql",
+        "weight": 2
+      },
+      {
+        "skillId": "python",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "docker",
+        "weight": 1
+      },
+      {
+        "skillId": "typescript",
+        "weight": 2
+      },
+      {
+        "skillId": "postgresql",
+        "weight": 1
+      }
+    ],
+    "searchKeywords": [
+      "全栈开发",
+      "全栈工程师"
+    ],
+    "salaryBand": {
+      "fresh": [
+        9,
+        15
+      ],
+      "junior": [
+        15,
+        24
+      ],
+      "mid": [
+        24,
+        38
+      ],
+      "senior": [
+        38,
+        60
+      ],
+      "expert": [
+        60,
+        90
+      ]
+    },
+    "typicalTitles": [
+      "全栈工程师",
+      "全栈开发工程师"
+    ],
+    "typicalYears": [
+      2,
+      6
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "mobile",
+    "name": "移动开发工程师",
+    "aliases": [
+      "移动开发",
+      "客户端开发"
+    ],
+    "category": "mobile",
+    "coreSkills": [
+      {
+        "skillId": "android",
+        "weight": 3
+      },
+      {
+        "skillId": "kotlin",
+        "weight": 2
+      },
+      {
+        "skillId": "ios",
+        "weight": 2
+      },
+      {
+        "skillId": "swift",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "flutter",
+        "weight": 2
+      },
+      {
+        "skillId": "compose",
+        "weight": 2
+      },
+      {
+        "skillId": "miniprogram",
+        "weight": 1
+      }
+    ],
+    "searchKeywords": [
+      "移动开发",
+      "客户端开发"
+    ],
+    "salaryBand": {
+      "fresh": [
+        9,
+        14
+      ],
+      "junior": [
+        14,
+        22
+      ],
+      "mid": [
+        22,
+        35
+      ],
+      "senior": [
+        35,
+        55
+      ],
+      "expert": [
+        55,
+        80
+      ]
+    },
+    "typicalTitles": [
+      "移动端工程师",
+      "客户端开发工程师"
+    ],
+    "typicalYears": [
+      1,
+      5
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "android",
+    "name": "Android 开发工程师",
+    "aliases": [
+      "安卓开发",
+      "Android开发"
+    ],
+    "category": "mobile",
+    "coreSkills": [
+      {
+        "skillId": "android",
+        "weight": 3
+      },
+      {
+        "skillId": "kotlin",
+        "weight": 3
+      },
+      {
+        "skillId": "java",
+        "weight": 2
+      },
+      {
+        "skillId": "jetpack",
+        "weight": 2
+      },
+      {
+        "skillId": "compose",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "flutter",
+        "weight": 1
+      },
+      {
+        "skillId": "git",
+        "weight": 1
+      }
+    ],
+    "searchKeywords": [
+      "Android开发",
+      "安卓开发"
+    ],
+    "salaryBand": {
+      "fresh": [
+        9,
+        14
+      ],
+      "junior": [
+        14,
+        22
+      ],
+      "mid": [
+        22,
+        34
+      ],
+      "senior": [
+        34,
+        52
+      ],
+      "expert": [
+        52,
+        78
+      ]
+    },
+    "typicalTitles": [
+      "Android工程师",
+      "安卓开发工程师"
+    ],
+    "typicalYears": [
+      1,
+      5
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "ios",
+    "name": "iOS 开发工程师",
+    "aliases": [
+      "苹果开发",
+      "iOS开发"
+    ],
+    "category": "mobile",
+    "coreSkills": [
+      {
+        "skillId": "ios",
+        "weight": 3
+      },
+      {
+        "skillId": "swift",
+        "weight": 3
+      },
+      {
+        "skillId": "objective-c",
+        "weight": 2
+      },
+      {
+        "skillId": "swiftui",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "flutter",
+        "weight": 1
+      },
+      {
+        "skillId": "compose",
+        "weight": 1
+      }
+    ],
+    "searchKeywords": [
+      "iOS开发",
+      "苹果开发"
+    ],
+    "salaryBand": {
+      "fresh": [
+        10,
+        15
+      ],
+      "junior": [
+        15,
+        23
+      ],
+      "mid": [
+        23,
+        36
+      ],
+      "senior": [
+        36,
+        55
+      ],
+      "expert": [
+        55,
+        80
+      ]
+    },
+    "typicalTitles": [
+      "iOS工程师",
+      "iOS开发工程师"
+    ],
+    "typicalYears": [
+      1,
+      5
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "data-analyst",
+    "name": "数据分析师",
+    "aliases": [
+      "数据分析",
+      "商业分析"
+    ],
+    "category": "data",
+    "coreSkills": [
+      {
+        "skillId": "sql",
+        "weight": 3
+      },
+      {
+        "skillId": "python",
+        "weight": 2
+      },
+      {
+        "skillId": "pandas",
+        "weight": 2
+      },
+      {
+        "skillId": "tableau",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "powerbi",
+        "weight": 2
+      },
+      {
+        "skillId": "sql",
+        "weight": 1
+      },
+      {
+        "skillId": "numpy",
+        "weight": 1
+      }
+    ],
+    "searchKeywords": [
+      "数据分析师",
+      "数据分析"
+    ],
+    "salaryBand": {
+      "fresh": [
+        7,
+        12
+      ],
+      "junior": [
+        12,
+        18
+      ],
+      "mid": [
+        18,
+        28
+      ],
+      "senior": [
+        28,
+        42
+      ],
+      "expert": [
+        42,
+        60
+      ]
+    },
+    "typicalTitles": [
+      "数据分析师",
+      "商业分析师"
+    ],
+    "typicalYears": [
+      1,
+      4
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "data-engineer",
+    "name": "数据开发工程师",
+    "aliases": [
+      "数据仓库",
+      "大数据开发",
+      "ETL开发"
+    ],
+    "category": "data",
+    "coreSkills": [
+      {
+        "skillId": "sql",
+        "weight": 3
+      },
+      {
+        "skillId": "spark",
+        "weight": 3
+      },
+      {
+        "skillId": "hadoop",
+        "weight": 2
+      },
+      {
+        "skillId": "etl",
+        "weight": 3
+      },
+      {
+        "skillId": "python",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "hive",
+        "weight": 2
+      },
+      {
+        "skillId": "flink",
+        "weight": 2
+      },
+      {
+        "skillId": "kafka",
+        "weight": 1
+      }
+    ],
+    "searchKeywords": [
+      "数据开发",
+      "大数据开发",
+      "数据仓库"
+    ],
+    "salaryBand": {
+      "fresh": [
+        9,
+        15
+      ],
+      "junior": [
+        15,
+        24
+      ],
+      "mid": [
+        24,
+        38
+      ],
+      "senior": [
+        38,
+        58
+      ],
+      "expert": [
+        58,
+        85
+      ]
+    },
+    "typicalTitles": [
+      "数据开发工程师",
+      "大数据工程师"
+    ],
+    "typicalYears": [
+      2,
+      6
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "ai-engineer",
+    "name": "AI 工程师",
+    "aliases": [
+      "人工智能工程师",
+      "算法工程师"
+    ],
+    "category": "ai",
+    "coreSkills": [
+      {
+        "skillId": "python",
+        "weight": 3
+      },
+      {
+        "skillId": "machinelearning",
+        "weight": 3
+      },
+      {
+        "skillId": "pytorch",
+        "weight": 3
+      },
+      {
+        "skillId": "deeplearning",
+        "weight": 3
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "llm",
+        "weight": 3
+      },
+      {
+        "skillId": "nlp",
+        "weight": 2
+      },
+      {
+        "skillId": "cv",
+        "weight": 2
+      },
+      {
+        "skillId": "transformer",
+        "weight": 2
+      }
+    ],
+    "searchKeywords": [
+      "AI工程师",
+      "算法工程师",
+      "机器学习工程师"
+    ],
+    "salaryBand": {
+      "fresh": [
+        15,
+        25
+      ],
+      "junior": [
+        25,
+        40
+      ],
+      "mid": [
+        40,
+        65
+      ],
+      "senior": [
+        65,
+        100
+      ],
+      "expert": [
+        100,
+        150
+      ]
+    },
+    "typicalTitles": [
+      "AI工程师",
+      "算法工程师"
+    ],
+    "typicalYears": [
+      3,
+      8
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "devops",
+    "name": "DevOps 工程师",
+    "aliases": [
+      "运维开发",
+      "SRE",
+      "自动化测试运维"
+    ],
+    "category": "devops",
+    "coreSkills": [
+      {
+        "skillId": "linux",
+        "weight": 3
+      },
+      {
+        "skillId": "docker",
+        "weight": 3
+      },
+      {
+        "skillId": "kubernetes",
+        "weight": 3
+      },
+      {
+        "skillId": "jenkins",
+        "weight": 2
+      },
+      {
+        "skillId": "git",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "aws",
+        "weight": 2
+      },
+      {
+        "skillId": "terraform",
+        "weight": 2
+      },
+      {
+        "skillId": "prometheus",
+        "weight": 2
+      },
+      {
+        "skillId": "nginx",
+        "weight": 1
+      }
+    ],
+    "searchKeywords": [
+      "DevOps工程师",
+      "运维开发",
+      "SRE"
+    ],
+    "salaryBand": {
+      "fresh": [
+        9,
+        15
+      ],
+      "junior": [
+        15,
+        24
+      ],
+      "mid": [
+        24,
+        38
+      ],
+      "senior": [
+        38,
+        58
+      ],
+      "expert": [
+        58,
+        85
+      ]
+    },
+    "typicalTitles": [
+      "DevOps工程师",
+      "SRE",
+      "运维开发工程师"
+    ],
+    "typicalYears": [
+      2,
+      6
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "testing",
+    "name": "测试工程师",
+    "aliases": [
+      "软件测试",
+      "QA",
+      "自动化测试"
+    ],
+    "category": "testing",
+    "coreSkills": [
+      {
+        "skillId": "pytest",
+        "weight": 2
+      },
+      {
+        "skillId": "selenium",
+        "weight": 2
+      },
+      {
+        "skillId": "junit",
+        "weight": 2
+      },
+      {
+        "skillId": "playwright",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "jmeter",
+        "weight": 2
+      },
+      {
+        "skillId": "loadrunner",
+        "weight": 1
+      },
+      {
+        "skillId": "python",
+        "weight": 2
+      }
+    ],
+    "searchKeywords": [
+      "测试工程师",
+      "软件测试",
+      "自动化测试"
+    ],
+    "salaryBand": {
+      "fresh": [
+        7,
+        11
+      ],
+      "junior": [
+        11,
+        17
+      ],
+      "mid": [
+        17,
+        26
+      ],
+      "senior": [
+        26,
+        40
+      ],
+      "expert": [
+        40,
+        60
+      ]
+    },
+    "typicalTitles": [
+      "测试工程师",
+      "QA工程师"
+    ],
+    "typicalYears": [
+      1,
+      4
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "product-manager",
+    "name": "产品经理",
+    "aliases": [
+      "产品",
+      "PM"
+    ],
+    "category": "product",
+    "coreSkills": [
+      {
+        "skillId": "requirement",
+        "weight": 3
+      },
+      {
+        "skillId": "productdesign",
+        "weight": 3
+      },
+      {
+        "skillId": "prototype",
+        "weight": 2
+      },
+      {
+        "skillId": "agile",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "axure",
+        "weight": 2
+      },
+      {
+        "skillId": "figma",
+        "weight": 1
+      },
+      {
+        "skillId": "sql",
+        "weight": 1
+      }
+    ],
+    "searchKeywords": [
+      "产品经理",
+      "产品"
+    ],
+    "salaryBand": {
+      "fresh": [
+        8,
+        13
+      ],
+      "junior": [
+        13,
+        20
+      ],
+      "mid": [
+        20,
+        32
+      ],
+      "senior": [
+        32,
+        50
+      ],
+      "expert": [
+        50,
+        75
+      ]
+    },
+    "typicalTitles": [
+      "产品经理",
+      "高级产品经理"
+    ],
+    "typicalYears": [
+      3,
+      8
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "ui-designer",
+    "name": "UI 设计师",
+    "aliases": [
+      "视觉设计师",
+      "交互设计师"
+    ],
+    "category": "design",
+    "coreSkills": [
+      {
+        "skillId": "figma",
+        "weight": 3
+      },
+      {
+        "skillId": "ui",
+        "weight": 3
+      },
+      {
+        "skillId": "sketch",
+        "weight": 2
+      },
+      {
+        "skillId": "photoshop",
+        "weight": 2
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "prototype",
+        "weight": 2
+      },
+      {
+        "skillId": "axure",
+        "weight": 1
+      }
+    ],
+    "searchKeywords": [
+      "UI设计师",
+      "视觉设计师"
+    ],
+    "salaryBand": {
+      "fresh": [
+        7,
+        11
+      ],
+      "junior": [
+        11,
+        17
+      ],
+      "mid": [
+        17,
+        26
+      ],
+      "senior": [
+        26,
+        40
+      ],
+      "expert": [
+        40,
+        60
+      ]
+    },
+    "typicalTitles": [
+      "UI设计师",
+      "视觉设计师"
+    ],
+    "typicalYears": [
+      1,
+      5
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "operations",
+    "name": "运营专员",
+    "aliases": [
+      "用户运营",
+      "内容运营",
+      "产品运营"
+    ],
+    "category": "operations",
+    "coreSkills": [
+      {
+        "skillId": "communication",
+        "weight": 2
+      },
+      {
+        "skillId": "productdesign",
+        "weight": 1
+      },
+      {
+        "skillId": "sql",
+        "weight": 1
+      }
+    ],
+    "bonusSkills": [
+      {
+        "skillId": "english",
+        "weight": 2
+      },
+      {
+        "skillId": "problemsolving",
+        "weight": 2
+      }
+    ],
+    "searchKeywords": [
+      "运营",
+      "用户运营",
+      "内容运营"
+    ],
+    "salaryBand": {
+      "fresh": [
+        5,
+        8
+      ],
+      "junior": [
+        8,
+        13
+      ],
+      "mid": [
+        13,
+        20
+      ],
+      "senior": [
+        20,
+        30
+      ],
+      "expert": [
+        30,
+        45
+      ]
+    },
+    "typicalTitles": [
+      "运营专员",
+      "用户运营"
+    ],
+    "typicalYears": [
+      1,
+      4
+    ],
+    "updatedAt": "2026-11-27"
+  }
+]
